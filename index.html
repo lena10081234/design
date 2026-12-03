@@ -492,6 +492,62 @@ button.pg{cursor:pointer}button.pg:hover{border-color:var(--blue);color:var(--bl
 @container (max-width:1050px){.ov{grid-template-columns:1fr 1fr}.fbwrap.with{grid-template-columns:minmax(0,1fr) 350px}}
 @container (max-width:760px){.ov{grid-template-columns:1fr}.span2{grid-column:auto}.fbwrap.with{grid-template-columns:1fr}.fbpanel{position:static;max-height:none}.pbody{padding-left:16px}}
 @media (max-width:1100px){.cgrid{grid-template-columns:1fr}}
+.tab-s{display:none}
+.ttabs .cnt.warm{background:#e8590c}
+.sec-t{display:flex;align-items:baseline;gap:10px;margin:6px 0 12px}
+.sec-t b{font-size:15px;font-weight:800}
+.hbtns{display:flex;gap:8px}
+.must-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-bottom:28px}
+.must{background:#fff;border:1px solid var(--line);border-left:4px solid #94a3b8;border-radius:12px;padding:14px 16px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:7px}
+.must.unread{border-left-color:#e8590c;background:#fffaf4}
+.must-top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.must h4{margin:0;font-size:15.5px;font-weight:800}
+.mbody{font-size:13px;line-height:1.65;white-space:pre-line;color:#3d4659}
+.newtag{font-size:11px;font-weight:800;color:#c2410c;background:#ffedd5;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.newtag.ok{color:#16774f;background:var(--green-soft)}
+.rcpt{display:flex;align-items:center;gap:4px;margin-top:4px;padding-top:10px;border-top:1px solid var(--line2);flex-wrap:wrap}
+.rcpt>span.off .av{opacity:.25;filter:grayscale(1)}
+.rcpt .sub{margin-left:4px}
+.iconbtn.sm{width:28px;height:28px}
+.note{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;box-shadow:var(--sh);overflow:hidden}
+.note.open{border-color:#c7d4f0}
+.note-h{display:flex;align-items:center;gap:14px;padding:14px 16px;width:100%;text-align:left}
+.note-h:hover{background:#fafbfe}
+.ndate{width:56px;flex-shrink:0;text-align:center;border-right:1px solid var(--line2);padding-right:12px}
+.ndate b{display:block;font-size:22px;font-weight:800;line-height:1.1}
+.ndate span{font-size:11px;color:var(--sub)}
+.ntitle{font-size:14.5px}
+.chev{font-size:12px;color:var(--sub);white-space:nowrap}
+.note-b{padding:4px 18px 18px 86px;display:grid;gap:16px}
+.note-sec h5{margin:0 0 6px;font-size:12px;color:var(--sub);font-weight:700}
+.att{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px}
+.att>span{display:inline-flex;align-items:center;gap:5px}
+.att>span.off{opacity:.35;text-decoration:line-through}
+.nlist2{margin:0;padding-left:20px;font-size:13.5px;line-height:1.75}
+.disc{margin:0;font-size:13.5px;line-height:1.7;color:#3d4659}
+.dec{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line2);font-size:13.5px}
+.dec:first-of-type{border-top:0}
+.dec .dt{flex:1;min-width:0;line-height:1.5}
+.chk{width:20px;height:20px;border-radius:6px;background:var(--green-soft);color:var(--green);font-weight:800;font-size:12px;display:grid;place-items:center;flex-shrink:0}
+.nowrap{white-space:nowrap}
+.nform{display:flex;flex-direction:column;gap:8px}
+.nform>label{font-size:13px;font-weight:700;margin-top:4px}
+.nform .memo{min-height:64px}
+.attpick{display:flex;flex-wrap:wrap;gap:6px}
+.attpick label{display:inline-flex;align-items:center;gap:5px;font-size:13px;background:#f6f8fb;border-radius:8px;padding:5px 9px;cursor:pointer;color:var(--text)}
+.arow{display:grid;grid-template-columns:96px 1fr 140px;gap:6px;margin-bottom:6px}
+.arow select,.arow input{border:1px solid var(--line);border-radius:8px;padding:7px 8px;font-size:13px;min-width:0;outline:none}
+.arow input:focus,.arow select:focus{border-color:var(--blue)}
+.chkline{display:flex!important;align-items:center;gap:8px;font-weight:500!important;font-size:13px!important}
+.mustbar{display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;padding:9px 14px;border-radius:10px;background:#fff4e6;border:1px solid #ffd8a8;text-align:left;font-size:13px}
+.mustbar:hover{background:#ffecd2}
+.mustbar.done{background:#f4f6fa;border-color:var(--line)}
+.mb-tag{font-weight:800;color:#c2410c;white-space:nowrap}
+.mustbar.done .mb-tag{color:var(--sub)}
+.mb-t{flex:1;min-width:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mb-more{font-weight:500;color:var(--sub)}
+.mb-s{font-size:12px;color:#c2410c;white-space:nowrap}
+.mustbar.done .mb-s{color:var(--sub)}
 /* ---------- mobile ---------- */
 .navbtn{display:none}
 .mdots{display:none}
@@ -592,6 +648,16 @@ button.pg{cursor:pointer}button.pg:hover{border-color:var(--blue);color:var(--bl
  .title-in{font-size:20px}
  #toasts{left:10px;right:10px;width:auto;top:auto;bottom:14px}
  .courses{grid-template-columns:minmax(0,1fr)}
+ .tab-l{display:none}.tab-s{display:inline}
+ .mustbar{padding:8px 10px;gap:8px;font-size:12.5px}.mb-s{font-size:11px}
+ .hbtns{width:100%}.hbtns .btn{flex:1;justify-content:center}
+ .must-grid{grid-template-columns:minmax(0,1fr)}
+ .note-h{gap:10px;padding:12px}
+ .ndate{width:44px;padding-right:8px}.ndate b{font-size:18px}
+ .chev{display:none}
+ .note-b{padding:2px 12px 14px}
+ .dec{flex-wrap:wrap}.dec .btn{margin-left:30px}
+ .arow{grid-template-columns:76px 1fr;}.arow .a-due{grid-column:1/-1}
  .ov,.cgrid,.tri{grid-template-columns:minmax(0,1fr)!important}
  .ov>*{min-width:0}
  .span2{grid-column:auto!important}
@@ -768,6 +834,7 @@ let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!S.tasks){S=seed();S.files.push(...extraFiles())}
 if(!S.daily)S.daily=seedDaily();
 if(!S.folders){S.folders=[];S.files.push(...extraFiles())}
+if(!S.notes)addNotesSeed();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 
 const ui={viewFile:null,vPage:1,vPanel:true,vBack:'feedback',drFolder:'all',drQuery:'',drSort:'new',page:'dash',course:'c1',ctab:'home',ttab:'overview',pview:'month',pday:null,mY:TODAY.getFullYear(),mM:TODAY.getMonth(),wOff:0,hide:new Set(),chatOpen:true,chatTab:'team',dm:null,fbFile:null,fbFilter:'all',fbColor:'yellow',reply:null,notifOpen:false,typing:null};
@@ -861,14 +928,15 @@ function viewNoTeam(){const c=COURSE();return `<div class="cbanner" style="--c:$
 /* ---------- team workspace ---------- */
 function viewTeam(){
  const red=allUnresolvedRed(),cu=chatUnread();
- const tabs=[['overview','개요'],['planner','플래너'],['progress','진행상황'],['feedback','자료·피드백'],['drive','자료함']];
+ const tabs=[['notes','📌 중요·회의록','📌 중요'],['overview','개요','개요'],['planner','플래너','플래너'],['progress','진행상황','진행'],['feedback','자료·피드백','피드백'],['drive','자료함','자료함']],nun=myUnreadNotices();
  return `<div class="thead">
   <div class="crumb">디자인과 사회<span>›</span>팀프로젝트<span>›</span>3조</div>
   <div class="trow"><div><div class="tlabel">3조 · 기말 팀프로젝트</div><h1>캠퍼스 일회용컵 줄이기 캠페인 영상</h1></div>
    <div class="tactions"><div class="avstack">${MEMBERS.map(m=>av(m,32,true)).join('')}</div><span class="pill dday">최종 제출 ${dday(S.final)}</span>
    <button class="btn ${ui.chatOpen?'primary':'ghost'}" data-act="toggleChat">${IC.chat} 채팅${cu&&!ui.chatOpen?`<span class="badge">${cu}</span>`:''}</button></div></div>
-  <div class="ttabs">${tabs.map(([k,l])=>`<button class="${ui.ttab===k?'on':''}" data-act="ttab" data-id="${k}">${l}${k==='feedback'&&red?`<span class="cnt">${red}</span>`:''}</button>`).join('')}</div>
- </div><div class="tbody">${ui.viewFile?tViewer():({overview:tOverview,planner:tPlanner,progress:tProgress,feedback:tFeedback,drive:tDrive})[ui.ttab]()}</div>`;
+  ${(()=>{if(ui.ttab==='notes'&&!ui.viewFile)return '';const un=S.notices.filter(n=>!n.ack.includes(ME)).sort((a,b)=>b.time-a.time),all=S.notices.slice().sort((a,b)=>b.time-a.time);if(!all.length)return '';const f=un[0]||all[0];return `<button class="mustbar ${un.length?'':'done'}" data-act="ttab" data-id="notes"><span class="mb-tag">📌 중요</span><span class="mb-t">${esc(f.title)}${un.length>1?` <span class="mb-more">외 ${un.length-1}건</span>`:''}</span><span class="mb-s">${un.length?'아직 확인 안 함':'모두 확인함'} · 보기 ›</span></button>`})()}
+  <div class="ttabs">${tabs.map(([k,l,sh])=>`<button class="${ui.ttab===k?'on':''}" data-act="ttab" data-id="${k}"><span class="tab-l">${l}</span><span class="tab-s">${sh}</span>${k==='feedback'&&red?`<span class="cnt">${red}</span>`:''}${k==='notes'&&nun?`<span class="cnt warm">${nun}</span>`:''}</button>`).join('')}</div>
+ </div><div class="tbody">${ui.viewFile?tViewer():({overview:tOverview,planner:tPlanner,progress:tProgress,feedback:tFeedback,drive:tDrive,notes:tNotes})[ui.ttab]()}</div>`;
 }
 function ring(p,size=118,stroke=11,color='#2457d6'){const r=(size-stroke)/2,c=2*Math.PI*r;return `<svg width="${size}" height="${size}" style="transform:rotate(-90deg)"><circle cx="${size/2}" cy="${size/2}" r="${r}" stroke="#edf0f5" stroke-width="${stroke}" fill="none"/><circle cx="${size/2}" cy="${size/2}" r="${r}" stroke="${color}" stroke-width="${stroke}" fill="none" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-p/100)}"/></svg>`}
 function tOverview(){
@@ -884,6 +952,7 @@ function tOverview(){
   <div class="partbars">${MEMBERS.map(m=>{const pp=partProgress(m.part);return `<div class="pb"><span>${av(m,20)} ${m.part}</span><div class="bar"><i style="width:${pp}%;background:${m.color}"></i></div><span>${pp}%</span></div>`}).join('')}</div></div></section>
  <section class="card"><h3>최종 제출까지</h3><div class="big">${dday(S.final)}</div><div class="sub">${fmtDue(S.final)} 마감</div>
   ${nm?`<div class="meet"><span class="ic">${IC.video}</span><div style="flex:1"><b style="font-size:13px">${esc(nm.e.title)}</b><div class="sub">${fmtDate(nm.d)} ${nm.e.start}–${nm.e.end}</div></div><button class="btn ghost sm" data-act="meet">참여</button></div>`:''}</section>
+ ${(()=>{const must=S.notices.filter(n=>!n.ack.includes(ME)).sort((a,b)=>b.time-a.time),show=(must.length?must:S.notices.slice().sort((a,b)=>b.time-a.time)).slice(0,3);return `<section class="card"><h3>📌 꼭 봐야 할 내용<span class="sub">${must.length?`미확인 ${must.length}개`:'모두 확인'}</span></h3>${show.map(n=>`<div class="row click" data-act="ttab" data-id="notes">${n.ack.includes(ME)?'<span class="newtag ok">확인</span>':'<span class="newtag">NEW</span>'}<span class="rt">${esc(n.title)}</span><span class="sub">${n.ack.length}/${MEMBERS.length}명</span></div>`).join('')||'<div class="empty">필독 내용이 없어요</div>'}</section>`})()}
  <section class="card"><h3>내 할 일<span class="sub">마감 순</span></h3>${mine.length?mine.map(t=>`<div class="row click" data-act="editTask" data-id="${t.id}"><span class="spill" style="--c:${ST[t.status].c}">${ST[t.status].l}</span><span class="rt">${esc(t.title)}</span><span class="due ${ddayCls(t.due)}">${dday(t.due)}</span></div>`).join(''):'<div class="empty">모두 완료했어요 🎉</div>'}</section>
  <section class="card"><h3>확인이 필요한 피드백<span class="sub">${needs.length}건</span></h3>${needs.length?needs.slice(0,4).map(({f,x})=>`<div class="row click" data-act="viewFile" data-id="${f.id}" data-p="${x.page?x.page.slice(2):1}"><i class="dot ${x.color}"></i><span class="rt">${esc(x.text)}</span><span class="sub">${M(x.author).name}</span></div>`).join(''):'<div class="empty">모든 피드백이 반영됐어요</div>'}</section>
  <section class="card"><h3>이번 주 마감<span class="sub">7일 이내</span></h3>${week.map(t=>`<div class="row click" data-act="editTask" data-id="${t.id}">${av(M(t.assignee),22)}<span class="rt">${esc(t.title)}</span><span class="due ${ddayCls(t.due)}">${fmtDate(t.due)}</span></div>`).join('')||'<div class="empty">없음</div>'}</section>
@@ -1041,6 +1110,121 @@ function tFeedback(){
  ${S.files.slice().sort((a,b)=>b.time-a.time).map(postCard).join('')}</div>${sel?fbPanel(sel):''}</div>`;
 }
 
+
+
+/* ---------- 필독 · 회의록 ---------- */
+function seedNotes(){
+ const now=Date.now(),H=36e5;
+ let back=(dowOf(TODAY)-3+7)%7;if(back===0)back=7;
+ const w0=addDays(TODAY,-back);
+ const tid=t=>{const x=S.tasks.find(k=>k.title===t);return x?x.id:null};
+ const notes=[
+  {id:'n4',title:'3조 정기 회의 #4',date:ymd(w0),author:'m2',attendees:['m1','m2','m3','m4','m5'],memo:'박도현 10분 늦게 참석',
+   agenda:['대본 초안 피드백 정리','촬영 일정·장소 확정','인포그래픽 위치','중간발표 역할 분담'],
+   discussion:'대본 p.3 통계 수치에 출처가 없다는 의견이 많았음. 인터뷰 컷 앞에 인포그래픽을 넣으면 흐름이 자연스럽다는 데 모두 동의. 촬영 장소는 학생회관 1층으로 허가 완료.',
+   decisions:['p.3 통계는 공식 자료로 바꾸고 영상에 출처 자막 넣기','촬영은 학생회관 1층, 오후 2시부터 진행','인포그래픽은 인터뷰 컷 바로 앞에 5초 분량으로 삽입','중간발표는 박도현이 발표, 슬라이드 톤은 오세훈 시안 기준'],
+   actions:[{who:'m1',text:'통계 출처 찾아 대본 p.3 보완',due:ymd(TODAY),taskId:tid('일회용컵 통계 출처 보완')},{who:'m4',text:'촬영 장비·출연 동의서 준비',due:ymd(addDays(TODAY,1)),taskId:null},{who:'m3',text:'인포그래픽 시안 3종 공유',due:ymd(addDays(TODAY,5)),taskId:tid('인포그래픽 디자인')}]},
+  {id:'n3',title:'3조 정기 회의 #3',date:ymd(addDays(w0,-7)),author:'m2',attendees:['m1','m2','m3','m4'],memo:'박도현 불참(동아리 일정) · 회의록으로 공유',
+   agenda:['캠페인 콘셉트 확정','파트 분담','다음 주까지 할 일'],
+   discussion:'',
+   decisions:['캠페인 콘셉트: 「오늘 한 잔, 내 컵으로」','파트: 자료조사 정다은 / 기획·대본 한지민 / 디자인 오세훈 / 영상 편집 윤서연 / 발표 박도현','정기 회의는 매주 수요일 19:00'],
+   actions:[{who:'m2',text:'대본 초안 작성',due:ymd(addDays(TODAY,-1)),taskId:tid('대본 초안 작성')},{who:'m3',text:'스토리보드 1차',due:ymd(addDays(TODAY,-3)),taskId:tid('스토리보드 1차')}]},
+  {id:'n2',title:'3조 정기 회의 #2',date:ymd(addDays(w0,-14)),author:'m1',attendees:['m1','m2','m3','m4','m5'],memo:'',
+   agenda:['주제 후보 3개 중 선정','자료조사 범위'],
+   discussion:'',
+   decisions:['주제: 캠퍼스 일회용컵 줄이기 캠페인 영상'],
+   actions:[{who:'m1',text:'선행 캠페인 사례 리서치',due:ymd(addDays(TODAY,-6)),taskId:tid('선행 캠페인 사례 리서치')}]},
+ ];
+ const notices=[
+  {id:uid(),title:'최종 제출 규칙',body:'· 파일명: 3조_캠페인영상_최종.mp4\n· 최종본은 마감 하루 전까지 자료함에 올리기\n· 아주BB 제출은 한지민(대표)이 진행',author:'m2',from:'정기 회의 #4에서',src:null,time:now-20*H,ack:['m2','m3','m4']},
+  {id:uid(),title:'촬영 당일 준비물·집합 시간',body:`· ${fmtDate(addDays(TODAY,1))} 13:50 학생회관 1층 집합\n· 배터리 3개, 출연 동의서 3부, 촬영 허가증\n· 비가 오면 실내 컷부터 촬영`,author:'m4',from:'정기 회의 #4에서',src:null,time:now-18*H,ack:['m4','m2']},
+  {id:uid(),title:'정기 회의는 매주 수요일 19:00',body:'· 장소: 도서관 그룹스터디룸 또는 팀플 허브 화상회의\n· 못 오면 하루 전까지 팀 채팅에 알리기',author:'m2',from:'정기 회의 #3에서',src:'n3:2',time:now-8*24*H,ack:['m1','m2','m3','m4','m5']},
+ ];
+ return {notes,notices};
+}
+function addNotesSeed(){const x=seedNotes();S.notes=x.notes;S.notices=x.notices;S.notifs.unshift({id:uid(),icon:'📌',title:'새 필독: 최종 제출 규칙',body:'한지민님이 올렸어요 · 확인이 필요해요',time:Date.now()-20*36e5,read:false,go:{ttab:'notes'}})}
+const myUnreadNotices=()=>S.notices.filter(n=>!n.ack.includes(ME)).length;
+function noticeCard(n){
+ const un=!n.ack.includes(ME),a=M(n.author);
+ return `<div class="must ${un?'unread':''}">
+  <div class="must-top">${un?'<span class="newtag">아직 확인 안 함</span>':'<span class="newtag ok">✓ 확인함</span>'}${n.from?`<span class="sub">${esc(n.from)}</span>`:''}</div>
+  <h4>${esc(n.title)}</h4><div class="mbody">${esc(n.body)}</div>
+  <div class="sub">${a.name} · ${rel(n.time)}</div>
+  <div class="rcpt">${MEMBERS.map(m=>`<span class="${n.ack.includes(m.id)?'':'off'}" title="${m.name} ${n.ack.includes(m.id)?'확인함':'아직 확인 안 함'}">${av(m,22)}</span>`).join('')}<span class="sub">${n.ack.length}/${MEMBERS.length}명 확인</span><span class="sp"></span>
+  ${n.author===ME?`<button class="iconbtn sm" data-act="unpin" data-id="${n.id}" title="필독에서 내리기">${IC.x}</button>`:''}
+  <button class="btn ${un?'primary':'ghost'} sm" data-act="ack" data-id="${n.id}">${un?'확인했어요':'확인 취소'}</button></div></div>`;
+}
+function noteCard(nt){
+ const open=ui.noteOpen===nt.id,d=new Date(nt.date+'T00:00');
+ const sec=(t,h)=>`<div class="note-sec"><h5>${t}</h5>${h}</div>`;
+ return `<div class="note ${open?'open':''}"><button class="note-h" data-act="noteToggle" data-id="${nt.id}">
+  <div class="ndate"><b>${d.getDate()}</b><span>${d.getMonth()+1}월 · ${DOW[d.getDay()]}</span></div>
+  <div style="flex:1;min-width:0"><b class="ntitle">${esc(nt.title)}</b><div class="sub">참석 ${nt.attendees.length}/${MEMBERS.length} · 결정 ${nt.decisions.length} · 할 일 ${nt.actions.length} · 작성 ${M(nt.author).name}</div></div>
+  <span class="chev">${open?'접기 ▲':'펼치기 ▼'}</span></button>
+  ${open?`<div class="note-b">
+   ${sec('참석자',`<div class="att">${MEMBERS.map(m=>`<span class="${nt.attendees.includes(m.id)?'':'off'}">${av(m,22)}${m.name}</span>`).join('')}</div>${nt.memo?`<div class="sub" style="margin-top:6px">${esc(nt.memo)}</div>`:''}`)}
+   ${sec('안건',`<ol class="nlist2">${nt.agenda.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`)}
+   ${nt.discussion?sec('논의 내용',`<p class="disc">${esc(nt.discussion)}</p>`):''}
+   ${sec('결정 사항',nt.decisions.map((x,i)=>{const pinned=S.notices.some(n=>n.src===nt.id+':'+i);return `<div class="dec"><span class="chk">✓</span><span class="dt">${esc(x)}</span>${pinned?'<span class="sub nowrap">📌 필독에 있음</span>':`<button class="btn ghost sm" data-act="pinDec" data-id="${nt.id}" data-i="${i}">📌 필독으로</button>`}</div>`}).join('')||'<div class="sub">없음</div>')}
+   ${sec('할 일',nt.actions.map((a,i)=>{const t=a.taskId&&S.tasks.find(x=>x.id===a.taskId);return `<div class="dec">${av(M(a.who),22)}<span class="dt">${esc(a.text)} <span class="sub nowrap">· ${M(a.who).name} · ~${fmtDate(a.due+'T00:00')}</span></span>${t?`<button class="btn ghost sm" data-act="editTask" data-id="${t.id}">플래너에서 보기</button>`:`<button class="btn ghost sm" data-act="actToTask" data-id="${nt.id}" data-i="${i}">+ 플래너에 추가</button>`}</div>`}).join('')||'<div class="sub">없음</div>')}
+  </div>`:''}</div>`;
+}
+function tNotes(){
+ const un=S.notices.filter(n=>!n.ack.includes(ME)).sort((a,b)=>b.time-a.time),rd=S.notices.filter(n=>n.ack.includes(ME)).sort((a,b)=>b.time-a.time);
+ const notes=S.notes.slice().sort((a,b)=>b.date.localeCompare(a.date));
+ if(ui.noteOpen===undefined)ui.noteOpen=notes[0]&&notes[0].id;
+ return `<div class="feedhead"><div><h3>📌 중요 · 회의록</h3><p class="sub">팀원 모두가 꼭 봐야 할 내용과 정기 회의 기록을 한곳에 모아요. 중요 공지는 누가 확인했는지까지 보여요.</p></div><span class="sp"></span><div class="hbtns"><button class="btn ghost" data-act="newNotice">+ 중요 공지 올리기</button><button class="btn primary" data-act="newNote">+ 회의록 쓰기</button></div></div>
+ <div class="sec-t"><b>꼭 봐야 할 내용</b><span class="sub">${un.length?`아직 확인 안 한 내용 ${un.length}개`:'모두 확인했어요'}</span></div>
+ <div class="must-grid">${[...un,...rd].map(noticeCard).join('')||'<div class="empty">필독 내용이 없어요</div>'}</div>
+ <div class="sec-t"><b>회의록</b><span class="sub">${notes.length}개 · 결정 사항은 필독으로, 할 일은 플래너로 바로 보낼 수 있어요</span></div>
+ ${notes.map(noteCard).join('')||'<div class="empty">아직 회의록이 없어요</div>'}`;
+}
+const actRow=(who=ME,text='',due=ymd(addDays(TODAY,3)))=>`<div class="arow"><select class="a-who">${opt(MEMBERS.map(m=>[m.id,m.name]),who)}</select><input class="a-text" placeholder="할 일" value="${esc(text)}"><input class="a-due" type="date" value="${due}"></div>`;
+function openNoteModal(){
+ const nm=nextTeamMeeting();
+ modal(`<div class="mhd"><h2>📝 회의록 쓰기</h2><button data-act="closeModal">${IC.x}</button></div>
+ <input class="title-in" id="ntTitle" value="3조 정기 회의 #${Math.max(0,...S.notes.map(n=>+((n.title.match(/#(\d+)/)||[])[1]||0)))+1}">
+ <div class="props">
+  <label>날짜</label><input type="date" id="ntDate" value="${ymd(TODAY)}">
+  <label>참석자</label><div class="attpick">${MEMBERS.map(m=>`<label><input type="checkbox" class="nt-att" value="${m.id}" checked>${m.name}</label>`).join('')}</div>
+ </div>
+ <div class="nform">
+  <label>안건 <span class="sub">(한 줄에 하나씩)</span></label><textarea id="ntAgenda" rows="3" class="memo" placeholder="예: 촬영 일정 확정&#10;중간발표 역할 분담"></textarea>
+  <label>논의 내용</label><textarea id="ntDisc" rows="3" class="memo" placeholder="주요 의견과 근거를 적어주세요"></textarea>
+  <label>결정 사항 <span class="sub">(한 줄에 하나씩)</span></label><textarea id="ntDec" rows="3" class="memo" placeholder="예: 촬영은 금요일 오후 2시, 학생회관"></textarea>
+  <label>할 일</label><div id="ntActs">${actRow()}${actRow('m2')}</div><button class="btn ghost sm" data-act="addActRow" style="align-self:flex-start">+ 할 일 추가</button>
+  <label class="chkline"><input type="checkbox" id="ntToPlanner" checked> 할 일을 플래너에 바로 추가 (담당자에게 마감 1일 전 알림)</label>
+  <label class="chkline"><input type="checkbox" id="ntPin"> 결정 사항을 필독으로 올리기</label>
+ </div>
+ <div class="mf"><span class="sp"></span><button class="btn ghost" data-act="closeModal">취소</button><button class="btn primary" data-act="saveNote">저장하고 팀에 공유</button></div>`);
+}
+function taskFromAction(a,nt){const t={id:uid(),title:a.text,assignee:a.who,part:M(a.who).part,status:'todo',due:a.due+'T23:59',progress:0,remind:'1d',memo:`${nt.title}에서 정한 할 일`,notified:false};S.tasks.push(t);a.taskId=t.id;return t}
+function saveNote(){
+ const g=id=>document.getElementById(id).value.trim(),lines=s=>s.split('\n').map(x=>x.trim()).filter(Boolean);
+ const title=g('ntTitle');if(!title){snack('회의 제목을 입력해주세요');return}
+ const att=[...document.querySelectorAll('.nt-att:checked')].map(i=>i.value);
+ const actions=[...document.querySelectorAll('#ntActs .arow')].map(r=>({who:r.querySelector('.a-who').value,text:r.querySelector('.a-text').value.trim(),due:r.querySelector('.a-due').value||ymd(addDays(TODAY,3)),taskId:null})).filter(a=>a.text);
+ const nt={id:uid(),title,date:g('ntDate')||ymd(TODAY),author:ME,attendees:att,memo:'',agenda:lines(g('ntAgenda')),discussion:g('ntDisc'),decisions:lines(g('ntDec')),actions};
+ if(!nt.agenda.length&&!nt.decisions.length&&!actions.length){snack('안건, 결정 사항, 할 일 중 하나는 적어주세요');return}
+ if(document.getElementById('ntToPlanner').checked)actions.forEach(a=>taskFromAction(a,nt));
+ if(document.getElementById('ntPin').checked)nt.decisions.forEach((x,i)=>S.notices.push({id:uid(),title:x.length>28?x.slice(0,28)+'…':x,body:x.length>28?x:'',author:ME,from:`${title}에서`,src:nt.id+':'+i,time:Date.now(),ack:[ME]}));
+ S.notes.push(nt);ui.noteOpen=nt.id;
+ teamSys(`📝 ${M(ME).name}님이 「${title}」 회의록을 올렸어요 · 결정 ${nt.decisions.length}개 · 할 일 ${actions.length}개`);
+ save();closeModal();checkReminders();render();snack('회의록을 저장하고 팀 채팅에 공유했어요');
+}
+function openNoticeModal(){
+ modal(`<div class="mhd"><h2>📌 필독 올리기</h2><button data-act="closeModal">${IC.x}</button></div>
+ <input class="title-in" id="nzTitle" placeholder="제목 (예: 중간발표 리허설 일정)">
+ <textarea class="memo" id="nzBody" style="min-height:120px" placeholder="팀원 모두가 꼭 알아야 할 내용을 적어주세요. 한 줄에 하나씩 쓰면 읽기 쉬워요."></textarea>
+ <div class="mf"><span class="sp"></span><button class="btn ghost" data-act="closeModal">취소</button><button class="btn primary" data-act="saveNotice">올리고 팀원에게 알리기</button></div>`);
+}
+function saveNotice(){
+ const title=$('#nzTitle').value.trim(),body=$('#nzBody').value.trim();
+ if(!title){snack('제목을 입력해주세요');return}
+ S.notices.push({id:uid(),title,body,author:ME,from:'',src:null,time:Date.now(),ack:[ME]});
+ teamSys(`📌 ${M(ME).name}님이 필독을 올렸어요: ${title}`);
+ save();closeModal();render();snack('팀원 4명에게 필독 알림을 보냈어요 · 누가 확인했는지 카드에서 볼 수 있어요');
+}
 
 /* drive (자료함) */
 const folderOf=f=>f.folder||M(f.author).part;
@@ -1312,7 +1496,7 @@ function saveUpdate(){
 /* ---------- actions ---------- */
 const A={
  reset(){modal(`<div class="mhd"><h2>데모 초기화</h2><button data-act="closeModal">${IC.x}</button></div><p style="font-size:15px;line-height:1.6">추가하거나 바꾼 작업·일정·피드백·채팅을 모두 지우고<br>처음 데모 상태로 되돌릴까요?</p><div class="mf"><span class="sp"></span><button class="btn ghost" data-act="closeModal">취소</button><button class="btn primary" data-act="doReset">초기화</button></div>`)},
- doReset(){try{localStorage.removeItem(KEY)}catch(e){}S=seed();S.daily=seedDaily();S.files.push(...extraFiles());save();closeModal();render();snack('데모 데이터를 초기화했어요')},
+ doReset(){try{localStorage.removeItem(KEY)}catch(e){}S=seed();S.daily=seedDaily();S.files.push(...extraFiles());addNotesSeed();ui.noteOpen=undefined;save();closeModal();render();snack('데모 데이터를 초기화했어요')},
  go(b){ui.page=b.dataset.page;render()},
  openCourse(b){ui.page='course';if(ui.course!==b.dataset.id){ui.course=b.dataset.id;ui.ctab='home'}render()},
  ctab(b){ui.ctab=b.dataset.id;render()},
@@ -1345,6 +1529,14 @@ const A={
  vGo(b){vGo(+b.dataset.p)},
  vStep(b){const n=document.querySelectorAll('.vstage .vpage').length;vGo(Math.min(n,Math.max(1,ui.vPage+ +b.dataset.d)))},
  pgJump(b){const id=b.dataset.f,p=+b.dataset.p;if(ui.viewFile===id)vGo(p);else viewFile(id,p)},
+ ack(b){const n=S.notices.find(x=>x.id===b.dataset.id);const i=n.ack.indexOf(ME);if(i<0){n.ack.push(ME);snack('확인 표시를 남겼어요 · 팀원들이 볼 수 있어요')}else{n.ack.splice(i,1);snack('확인을 취소했어요')}save();renderMain()},
+ unpin(b){S.notices=S.notices.filter(x=>x.id!==b.dataset.id);save();renderMain();snack('필독에서 내렸어요')},
+ noteToggle(b){ui.noteOpen=ui.noteOpen===b.dataset.id?null:b.dataset.id;renderMain()},
+ pinDec(b){const nt=S.notes.find(x=>x.id===b.dataset.id),i=+b.dataset.i,x=nt.decisions[i];S.notices.push({id:uid(),title:x.length>28?x.slice(0,28)+'…':x,body:x.length>28?x:'',author:ME,from:`${nt.title}에서`,src:nt.id+':'+i,time:Date.now(),ack:[ME]});teamSys(`📌 ${M(ME).name}님이 필독을 올렸어요: ${x}`);save();renderMain();snack('필독으로 올리고 팀원에게 알렸어요')},
+ actToTask(b){const nt=S.notes.find(x=>x.id===b.dataset.id),a=nt.actions[+b.dataset.i];const t=taskFromAction(a,nt);save();checkReminders();renderMain();snack(`플래너에 추가했어요 · ${M(t.assignee).name}님에게 마감 1일 전 알림`)},
+ newNote(){openNoteModal()},saveNote(){saveNote()},
+ addActRow(){$('#ntActs').insertAdjacentHTML('beforeend',actRow())},
+ newNotice(){openNoticeModal()},saveNotice(){saveNotice()},
  drFolder(b){ui.drFolder=b.dataset.id;renderMain()},
  newFolder(){openFolderModal()},
  saveFolder(){const n=$('#fdName').value.trim();if(!n){snack('폴더 이름을 입력해주세요');return}if(allFolders().includes(n)){snack('같은 이름의 폴더가 이미 있어요');return}S.folders.push(n);save();closeModal();ui.drFolder=n;renderMain();snack(`📁 「${n}」 폴더를 만들었어요`)},saveUpload(){saveUpload()},
